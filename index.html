@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta name="google-site-verification" content="kHAXZzkW2I8rhclYcnpU_-ZbxgAHR8HXivx_1jkrvTQ" />
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panduan Lengkap XYplorer: File Manager Tabbed Terbaik, Cepat, dan Portabel untuk PC Windows</title>
+  <meta name="description" content="Ulasan mendalam XYplorer file manager: navigasi tabbed dan dual-pane, pencarian file instan, pratinjau multimedia, scripting otomatis, dan optimasi Windows.">
+  <style>
+    :root {
+      --primary: #6366f1;
+      --primary-hover: #4f46e5;
+      --bg: #090d16;
+      --card-bg: #111827;
+      --card-border: #1e293b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #818cf8;
+      --accent-glow: rgba(99, 102, 241, 0.15);
+      --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-stack);
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.85;
+      padding: 0;
+    }
+
+    header {
+      background: linear-gradient(135deg, #090d16 0%, #1e1b4b 50%, #312e81 100%);
+      padding: 65px 20px;
+      text-align: center;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-glow);
+      color: var(--accent);
+      border: 1px solid rgba(129, 140, 248, 0.35);
+      padding: 6px 18px;
+      border-radius: 9999px;
+      font-size: 0.875rem;
+      font-weight: 700;
+      margin-bottom: 22px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      max-width: 940px;
+      margin: 0 auto 20px;
+      line-height: 1.3;
+      color: #ffffff;
+      font-weight: 800;
+    }
+
+    .meta {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    article {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 42px;
+      box-shadow: 0 12px 35px -10px rgba(0, 0, 0, 0.6);
+    }
+
+    h2 {
+      font-size: 1.75rem;
+      color: var(--accent);
+      margin: 42px 0 18px;
+      border-left: 4px solid var(--primary);
+      padding-left: 14px;
+      font-weight: 700;
+    }
+
+    h3 {
+      font-size: 1.35rem;
+      color: #f1f5f9;
+      margin: 26px 0 12px;
+      font-weight: 600;
+    }
+
+    p {
+      margin-bottom: 22px;
+      color: #cbd5e1;
+      font-size: 1.05rem;
+    }
+
+    ul, ol {
+      margin: 0 0 26px 24px;
+      color: #cbd5e1;
+    }
+
+    li {
+      margin-bottom: 10px;
+      font-size: 1.02rem;
+    }
+
+    .img-card {
+      margin: 36px 0;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--card-border);
+      background: #080d14;
+    }
+
+    .img-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .img-card:hover img {
+      transform: scale(1.02);
+    }
+
+    .img-caption {
+      padding: 12px 18px;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      background: #0d1522;
+      border-top: 1px solid var(--card-border);
+      font-style: italic;
+      text-align: center;
+    }
+
+    .callout {
+      background: rgba(99, 102, 241, 0.08);
+      border-left: 4px solid var(--primary);
+      padding: 22px;
+      border-radius: 0 12px 12px 0;
+      margin: 32px 0;
+    }
+
+    .callout p {
+      margin-bottom: 0;
+      color: #e0e7ff;
+      font-weight: 500;
+    }
+
+    .btn-download {
+      display: inline-block;
+      background: linear-gradient(135deg, #6366f1, #4f46e5);
+      color: #ffffff !important;
+      padding: 15px 32px;
+      font-size: 1.12rem;
+      font-weight: 800;
+      border-radius: 8px;
+      text-decoration: none;
+      box-shadow: 0 4px 18px rgba(99, 102, 241, 0.4);
+      transition: all 0.2s ease;
+      margin: 18px 0;
+    }
+
+    .btn-download:hover {
+      background: linear-gradient(135deg, #818cf8, #6366f1);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(99, 102, 241, 0.6);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 32px 0;
+      background: #0c1320;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 15px 18px;
+      text-align: left;
+      border-bottom: 1px solid var(--card-border);
+      font-size: 0.95rem;
+    }
+
+    th {
+      background: #1e293b;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    tr:hover {
+      background: #152233;
+    }
+
+    footer {
+      text-align: center;
+      padding: 45px 20px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--card-border);
+      margin-top: 60px;
+      font-size: 0.9rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      transition: color 0.2s ease;
+    }
+
+    a:hover {
+      color: #c7d2fe;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge">Produktivitas Komputasi & Manajemen Sistem Windows</div>
+    <h1>Panduan Lengkap XYplorer: File Manager Tabbed Terbaik, Cepat, dan Portabel untuk PC Windows</h1>
+    <div class="meta">
+      <span>Penulis: Praktisi Arsitektur Komputer & Power User</span>
+      <span>•</span>
+      <span>Kategori: Manajemen Berkas & Produktivitas</span>
+      <span>•</span>
+      <span>Pembaruan: 2026</span>
+    </div>
+  </header>
+
+  <div class="container">
+    <article>
+      <p>Bagi siapa pun yang menggunakan komputer berbasis sistem operasi Windows untuk aktivitas profesional sehari-hari—baik itu programmer, desainer grafis, video editor, fotografer, arsitek sistem, maupun teknisi IT—manajemen berkas dan direktori adalah aktivitas yang dilakukan secara terus-menerus tanpa henti. Setiap hari, ribuan dokumen, aset gambar, baris kode sumber, dan arsip data dipindahkan, disortir, disalin, serta dicari di antara ratusan partisi drive dan folder jaringan.</p>
+
+      <p>Namun, alat pengelola file bawaan standar Microsoft Windows, yaitu Windows Explorer (atau File Explorer di Windows 10 dan 11), sering kali terasa sangat kaku, lambat, dan memiliki fitur yang sangat terbatas untuk memenuhi kebutuhan alur kerja tingkat lanjut (power users). Kekurangan seperti ketiadaan navigasi multi-tab yang fleksibel, ketidakmampuan membuka dua panel folder secara berdampingan (dual-pane), pencarian berkas yang sering memakan waktu lama, serta minimnya alat otomatisasi massal sering kali menjadi hambatan besar bagi produktivitas kerja harian. Di sinilah perangkat lunak manajer berkas elit legendaris, <strong>XYplorer</strong>, hadir sebagai solusi puncak untuk menggantikan File Explorer bawaan secara sempurna.</p>
+
+      <!-- IMAGE 1 -->
+      <div class="img-card">
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80" alt="Workstation Komputer Laptop untuk Manajemen Berkas dan Produktivitas Kerja" loading="lazy">
+        <div class="img-caption">Gambar 1: Alur kerja profesional modern yang menuntut efisiensi navigasi file berkecepatan tinggi tanpa hambatan antarmuka.</div>
+      </div>
+
+      <h2>Apa Itu XYplorer?</h2>
+      <p>XYplorer adalah perangkat lunak manajer sistem berkas (file manager) mandiri tingkat lanjut yang dirancang khusus untuk seluruh varian sistem operasi Microsoft Windows. Dikembangkan oleh Donald Lessau sejak akhir dekade 1990-an dan terus diperbarui secara konsisten hingga saat ini, XYplorer menggabungkan kecepatan eksekusi native berkecepatan tinggi dengan fleksibilitas kustomisasi antarmuka yang nyaris tanpa batas.</p>
+
+      <p>Prinsip utama yang membedakan XYplorer dari seluruh kompetitornya adalah filosofi <strong>100% Portabilitas Murni</strong>. Perangkat lunak ini tidak memerlukan proses instalasi rumit, tidak mengubah registri sistem Windows di luar izin Anda, dan tidak menyebarkan file konfigurasi ke direktori sistem yang tersembunyi. Anda dapat menyalin seluruh folder program XYplorer ke dalam USB flash disk atau hard disk eksternal, dan membawanya ke komputer mana pun dengan seluruh pengaturan tab, riwayat pencarian, skrip otomatisasi, dan preferensi warna favorit Anda tetap terjaga utuh 100%.</p>
+
+      <div class="callout">
+        <p><strong>Rekomendasi Power User:</strong> Untuk membuka seluruh potensi fitur tanpa batasan lisensi evaluasi, dukungan skrip XYS tak terbatas, dan antarmuka dual-pane penuh, Anda dapat mengunduh <a href="https://bagas31.org/xyplorer-full-activated/" target="_blank" rel="noopener">xyplorer full activated</a> yang telah teruji kestabilannya pada Windows 11 dan 10.</p>
+      </div>
+
+      <h2>Fitur-Fitur Revolusioner XYplorer</h2>
+      <p>XYplorer dirancang dari sudut pandang efisiensi pengguna yang menghargai setiap detik waktu kerja mereka. Berikut adalah serangkaian fitur kunci yang menjadikannya standar emas manajer berkas:</p>
+
+      <h3>1. Navigasi Berbasis Tab Sejati (True Tabbed Browsing)</h3>
+      <p>Sama seperti kemudahan berselancar di internet menggunakan browser modern, XYplorer memungkinkan Anda membuka puluhan tab folder sekaligus di dalam satu jendela tunggal. Anda dapat memberi nama khusus pada setiap tab, mengunci tab penting (Lock Tab) agar posisinya tidak sengaja berpindah, menandai tab dengan ikon unik, serta menyimpan kumpulan tab yang sedang aktif sebagai <em>Workspace</em> yang dapat dipanggil kembali secara instan kapan pun Anda membutuhkannya.</p>
+
+      <h3>2. Tampilan Dua Panel Sekaligus (Dual-Pane Navigation)</h3>
+      <p>Memindahkan berkas dari satu folder ke folder lain sering kali membutuhkan proses drag-and-drop antar jendela yang merepotkan. XYplorer menyediakan mode Dual-Pane sejati (bisa diatur berdampingan horizontal kiri-kanan maupun vertikal atas-bawah). Setiap panel memiliki deretan tab independennya sendiri, sehingga Anda dapat dengan mudah membandingkan isi dua direktori yang berbeda dan melakukan operasi penyalinan secara visual dengan presisi mutlak.</p>
+
+      <h3>3. Mesin Pencarian File Berkecepatan Tinggi (Instant File Search)</h3>
+      <p>Jika fitur pencarian bawaan Windows sering terasa lambat dan sering kali gagal menemukan berkas yang diinginkan, mesin pencarian XYplorer bekerja secepat kilat. Anda dapat mencari berdasarkan nama berkas menggunakan pola Wildcard sederhana, ekspresi reguler (Regular Expressions / RegEx), ukuran berkas persis, rentang tanggal pembuatan dokumen, hingga pencarian teks biner di dalam isi berkas (Full-Text Content Search). Selain itu, terdapat fitur pencarian berkas duplikat terintegrasi untuk mendeteksi file ganda yang menghabiskan ruang penyimpanan Anda.</p>
+
+      <h3>4. Pratinjau Multimedia Instan (Universal File Preview)</h3>
+      <p>XYplorer menyertakan mesin pratinjau universal yang sangat andal di panel pratinjau samping (Preview Pane). Anda dapat melihat foto beresolusi tinggi, memutar berkas video dan audio secara instan, membaca isi dokumen PDF, memeriksa lembar kerja Office, melihat font tipografi, hingga memeriksa representasi heksadesimal (Hex View) file biner tanpa perlu membuka aplikasi pihak ketiga yang lambat.</p>
+
+      <!-- IMAGE 2 -->
+      <div class="img-card">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Dashboard Pengelolaan Data Terstruktur dan Visualisasi Direktori Modern" loading="lazy">
+        <div class="img-caption">Gambar 2: Pengelolaan ribuan berkas digital secara terorganisir dengan sistem penandaan warna dan filter visual otomatis.</div>
+      </div>
+
+      <h3>5. Sistem Penandaan Warna, Label, dan Tagging Cerdas</h3>
+      <p>Manajemen visual adalah salah satu kekuatan terbesar XYplorer. Anda dapat memberikan kode warna khusus (Color Filters) pada jenis file tertentu—misalnya mewarnai seluruh file video dengan warna biru cerah, file dokumen teks dengan warna hijau, dan file arsip terkompresi dengan warna oranye. Anda juga dapat menyematkan label status (seperti "Penting", "Selesai", "Perlu Ditinjau"), memberi rating bintang 1 hingga 5, serta menyematkan tag kata kunci khusus ke berkas mana pun tanpa mengubah ekstensi aslinya.</p>
+
+      <h3>6. Bahasa Otomatisasi Skrip Tingkat Lanjut (XYplorer Scripting / XYS)</h3>
+      <p>Bagi para administrator sistem dan pengembang, XYplorer menyediakan lingkungan bahasa skrip bawaan yang sangat kaya. Anda dapat menulis skrip sederhana untuk mengotomatisasi tugas-tugas repetitif yang kompleks: misalnya mengganti nama ratusan file secara massal dengan pola penomoran tanggal tertentu (Batch Rename), memilah berkas berdasarkan ekstensi ke dalam subfolder otomatis, atau membuat tombol khusus (Custom Toolbar Buttons) yang mengeksekusi urutan perintah komputasi hanya dengan satu klik mouse.</p>
+
+      <h3>7. Operasi Berkas di Latar Belakang dan Antrean (Queued Background Operations)</h3>
+      <p>Saat Anda menyalin atau memindahkan file berukuran masif (seperti file ISO 50 GB), antarmuka XYplorer tetap responsif dan tidak akan pernah macet. Program menyediakan manajer operasi latar belakang terpisah dengan sistem antrean (Queue). Anda dapat menambahkan beberapa tugas penyalinan berturut-turut tanpa membuat hard disk mengalami bottleneck akibat pembacaan multi-proses yang saling berebut bandwidth I/O.</p>
+
+      <!-- IMAGE 3 -->
+      <div class="img-card">
+        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80" alt="Kode Biner Digital dan Indeks Pencarian Sistem Berkas Cepat" loading="lazy">
+        <div class="img-caption">Gambar 3: Mesin pencarian indeks biner instan yang memungkinkan penemuan berkas tersembunyi di seluruh partisi drive dalam hitungan milidetik.</div>
+      </div>
+
+      <h2>Tabel Perbandingan: Windows File Explorer vs XYplorer</h2>
+      <p>Untuk melihat secara transparan peningkatan produktivitas yang ditawarkan oleh XYplorer, perhatikan tabel perbandingan fitur mendalam berikut:</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Fitur / Kapabilitas Sistem</th>
+            <th>Windows File Explorer Bawaan</th>
+            <th>XYplorer Professional Edition</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Navigasi Multi-Tab</td>
+            <td>Dasar (Hanya di Windows 11 Terbaru)</td>
+            <td>Lanjutan (Lock Tab, Renaming, Tab Sets, Icons)</td>
+          </tr>
+          <tr>
+            <td>Tampilan Dua Panel (Dual-Pane)</td>
+            <td>Tidak Didukung (Harus Buka 2 Jendela)</td>
+            <td>Didukung Penuh (Horizontal & Vertikal)</td>
+          </tr>
+          <tr>
+            <td>Portabilitas Murni (Tanpa Registry)</td>
+            <td>Tidak Bisa (Terintegrasi ke Shell Windows)</td>
+            <td>100% Portabel (Dapat Berjalan dari USB)</td>
+          </tr>
+          <tr>
+            <td>Pencarian Berkas Berbasis RegEx & Konten</td>
+            <td>Sangat Terbatas dan Lambat</td>
+            <td>Sangat Cepat dengan Boolean & RegEx</td>
+          </tr>
+          <tr>
+            <td>Penyaringan Warna Berkas (Color Filters)</td>
+            <td>Tidak Ada</td>
+            <td>Kustomisasi Warna Tanpa Batas</td>
+          </tr>
+          <tr>
+            <td>Pratinjau Multimedia & File Biner Hex</td>
+            <td>Sederhana dan Sering Error</td>
+            <td>Universal Previewer Terintegrasi Cepat</td>
+          </tr>
+          <tr>
+            <td>Dukungan Otomatisasi Skrip (Scripting)</td>
+            <td>Tidak Ada</td>
+            <td>Bahasa Skrip XYS Bawaan Lengkap</td>
+          </tr>
+          <tr>
+            <td>Antrean Operasi Salin/Pindah File</td>
+            <td>Tidak Ada Antrean Terpusat</td>
+            <td>Antrean Cerdas Latar Belakang (Queue)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Panduan Praktis Langkah Demi Langkah: Memaksimalkan Penggunaan XYplorer</h2>
+      <p>Ikuti panduan alur kerja berikut untuk mengubah komputer Anda menjadi mesin produktivitas tingkat tinggi menggunakan XYplorer:</p>
+
+      <ol>
+        <li><strong>Langkah 1 - Menyiapkan Tata Letak Dual-Pane:</strong> Buka XYplorer. Tekan tombol pintas <strong>F10</strong> pada keyboard Anda untuk langsung mengaktifkan mode Dual-Pane. Anda akan melihat dua panel folder terbuka berdampingan. Gunakan tombol <strong>Tab</strong> pada keyboard untuk berpindah fokus antar-panel secara kilat.</li>
+        <li><strong>Langkah 2 - Mengatur Tab Favorit dan Menguncinya:</strong> Buka folder-folder yang paling sering Anda akses (misalnya folder Proyek, Dokumen Kerja, dan Unduhan). Klik kanan pada tab folder tersebut dan pilih <em>Lock Location</em>. Ikon gembok kecil akan muncul, memastikan tab tersebut tidak akan berpindah meskipun Anda mengeklik tautan folder lain di dalamnya.</li>
+        <li><strong>Langkah 3 - Mengaktifkan Filter Warna untuk Membedakan Tipe Berkas:</strong> Buka menu <em>Tools -&gt; Configuration -&gt; Information and Safety -&gt; Color Filters</em>. Tambahkan aturan filter warna sederhana, misalnya ketikkan <code>*.pdf</code> dan pilih warna teks ungu. Seluruh berkas PDF di seluruh folder komputer Anda kini akan menyala dengan warna ungu yang mudah dikenali dalam sekejap mata.</li>
+        <li><strong>Langkah 4 - Melakukan Penggantian Nama Berkas Massal (Batch Rename):</strong> Pilih sekelompok berkas yang ingin Anda ubah namanya. Tekan <strong>F2</strong> untuk membuka jendela Rename khusus XYplorer. Manfaatkan fitur <em>Batch Rename</em> untuk menambahkan nomor urut otomatis (contoh: <code>Foto-Liburan-&lt;#01&gt;</code>) atau mengganti kata tertentu secara massal dengan pratinjau hasil sebelum perubahan dieksekusi secara permanen.</li>
+        <li><strong>Langkah 5 - Menyimpan Workspace Konfigurasi Anda:</strong> Setelah Anda menata posisi panel, tab, dan bilah alat sesuai kenyamanan Anda, buka menu <em>Window -&gt; Workspace -&gt; Save Workspace As</em>. Beri nama workspace Anda (misalnya "Mode Editing Harian"). Anda dapat membuat beberapa workspace berbeda untuk skenario kerja yang berlainan.</li>
+      </ol>
+
+      <h2>Tips Pintas Keyboard (Keyboard Shortcuts) Esensial</h2>
+      <p>Menguasai tombol pintas keyboard di XYplorer akan melipatgandakan kecepatan kerja Anda tanpa perlu bergantung pada mouse:</p>
+      <ul>
+        <li><strong>F10:</strong> Mengaktifkan atau menonaktifkan mode Dual-Pane secara instan.</li>
+        <li><strong>F11:</strong> Mengubah tata letak Dual-Pane antara horizontal (kiri-kanan) dan vertikal (atas-bawah).</li>
+        <li><strong>Ctrl + T:</strong> Membuka tab folder baru pada panel yang sedang aktif.</li>
+        <li><strong>Ctrl + W:</strong> Menutup tab yang sedang aktif.</li>
+        <li><strong>Ctrl + F:</strong> Melompat langsung ke panel pencarian berkas cepat.</li>
+        <li><strong>F8:</strong> Menampilkan atau menyembunyikan panel pohon navigasi direktori (Folder Tree).</li>
+      </ul>
+
+      <h2>Persyaratan Sistem Minimum (System Requirements)</h2>
+      <p>Meskipun memiliki fitur yang sangat melimpah, arsitektur kode native XYplorer yang dioptimalkan secara mendalam menjadikannya salah satu aplikasi paling ringan di dunia:</p>
+      <ul>
+        <li><strong>Sistem Operasi:</strong> Microsoft Windows 11, Windows 10, Windows 8.1, Windows 8, Windows 7, Windows Vista, serta Windows XP (mendukung penuh edisi 32-bit dan 64-bit).</li>
+        <li><strong>Prosesor:</strong> Minimal prosesor 1.0 GHz Intel atau AMD.</li>
+        <li><strong>Memori RAM:</strong> Minimal 512 MB RAM (1 GB RAM atau lebih sangat direkomendasikan).</li>
+        <li><strong>Ruang Hard Disk Bebas:</strong> Hanya membutuhkan sekitar 20 MB ruang kosong untuk instalasi program penuh.</li>
+        <li><strong>Hak Akses:</strong> Tidak memerlukan hak administrator khusus untuk dijalankan dalam mode portable.</li>
+      </ul>
+
+      <h2>Kesimpulan: Upgrade Mutlak untuk Pengalaman Komputasi Windows Anda</h2>
+      <p>Menggunakan Windows Explorer standar untuk menangani ribuan berkas kerja setiap hari ibarat menyeberangi samudra menggunakan perahu dayung. Sementara itu, beralih ke <strong>XYplorer</strong> adalah melangkah ke dalam kapal pesiar bermesin turbo yang dilengkapi dengan radar navigasi tercanggih.</p>
+
+      <p>Dengan kecepatan pencarian instan, kenyamanan navigasi dual-pane berbasis tab sejati, portabilitas murni tanpa sampah registri, serta otomatisasi skrip yang tak tertandingi, XYplorer adalah investasi perangkat lunak terbaik yang akan mentransformasi efisiensi kerja digital Anda selamanya.</p>
+
+      <div style="text-align: center; margin-top: 45px;">
+        <a href="https://bagas31.org/xyplorer-full-activated/" target="_blank" rel="noopener" class="btn-download">Unduh XYplorer Full Versi Lengkap</a>
+      </div>
+    </article>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Panduan Produktivitas Sistem & Manajemen Berkas Komputer Windows. Hak Cipta Dilindungi Undang-Undang.</p>
+  </footer>
+
+</body>
+</html>
